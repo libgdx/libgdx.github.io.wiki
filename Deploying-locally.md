@@ -14,10 +14,10 @@ gem install jekyll bundler
 bundle install
 ```
 
-4. Run Jekyll locally (website is automatically rebuild when modifying a file):
+4. Run Jekyll locally (website is automatically rebuilt when modifying a file):
 
 ```
-$ bundle exec jekyll serve --watch
+$ bundle exec jekyll serve
 > Configuration file: /Users/octocat/my-site/_config.yml
 >            Source: /Users/octocat/my-site
 >       Destination: /Users/octocat/my-site/_site

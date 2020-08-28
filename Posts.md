@@ -1,4 +1,4 @@
-A post is a blog post associated with a specific date.
+A post is a blog post associated with a specific date. See the [[Pages]] entry for some general introduction into how Jekyll sites are structured.
 
 # Example
 ```markdown

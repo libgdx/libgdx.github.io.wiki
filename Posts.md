@@ -1,5 +1,25 @@
 A post is a blog post associated with a specific date. See the [[Pages]] entry for some general introduction into how Jekyll sites are structured.
 
+# Specific Types of Posts
+## Changelogs
+If you're adding a new changelog post, please don't forget to update the link in the frontmatter of index.html: 
+
+```markdown
+feature_row3:
+  - image_path: /assets/images/update.jpeg
+    alt: "Latest version"
+    title: "libGDX 1.9.11"
+    excerpt: 'The latest version of libGDX, 1.9.11, has been released on 22 July 2020. Among various fixes and improvements it contains support for Linux ARM builds, which allows libGDX apps to be deployed on Rasperry Pis.'
+    url: "/gdx_1_9_11/"
+    btn_label: "See the full changelog"
+    btn_class: "btn--primary"
+```
+
+## Game Jam Announcements
+If you're adding a new game jam announcement, please don't forget to also update the community/jams/ page.
+
+<br/>
+
 # Example
 ```markdown
 ---

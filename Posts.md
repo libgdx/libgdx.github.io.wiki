@@ -13,6 +13,10 @@ header:
 excerpt: "The time has come - libGDX 1.9.11 has been released!"
 tags:
   - changelog
+
+show_author: true
+author_username: "crykn"
+author_displayname: "damios"
 ---
 
 The time has come - libGDX 1.9.11 has been released! It contains various different fixes and improvements. Furthermore, we're now also supporting to deploy Linux ARM builds, so Raspberry Pi: here we are!
@@ -26,3 +30,11 @@ The latest version of dependencies can, as always, be found [here](/dev/versions
 - Update to [MobiVM 2.3.8](https://www.patreon.com/posts/mobivm-2-3-8-new-31697037)
 - Update to [LWJGL 3.2.3](https://github.com/LWJGL/lwjgl3/releases/tag/3.2.3)
 ```
+
+This is basically the same as for pages. In additon:
+
+- Tags can be added, to group different articles (so far only used for changelogs)
+- Authors can be added:
+   1. Set `show_author: true`
+   2. Specify the author's GitHub _username_: `author_username: "crykn"`
+   3. Specify the name to display: `author_displayname: "damios"`

@@ -1,5 +1,7 @@
 A post is a blog post associated with a specific date. See the [[Pages]] entry for some general introduction into how Jekyll sites are structured.
 
+The date, when a post is to be published, is set via the file name of a new post. Setting a date in the future allows scheduling posts.
+
 # Specific Types of Posts
 ## Changelogs
 If you're adding a new changelog post, please don't forget to update the link in the frontmatter of index.html: 

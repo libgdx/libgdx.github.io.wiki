@@ -12,7 +12,7 @@ feature_row3:
     alt: "Latest version"
     title: "libGDX 1.9.11"
     excerpt: 'The latest version of libGDX, 1.9.11, has been released on 22 July 2020. Among various fixes and improvements it contains support for Linux ARM builds, which allows libGDX apps to be deployed on Rasperry Pis.'
-    url: "/gdx_1_9_11/"
+    url: "/news/2020/07/gdx_1_9_11/"
     btn_label: "See the full changelog"
     btn_class: "btn--primary"
 ```
@@ -39,6 +39,8 @@ tags:
 show_author: true
 author_username: "crykn"
 author_displayname: "damios"
+
+categories: news
 ---
 
 The time has come - libGDX 1.9.11 has been released! It contains various different fixes and improvements. Furthermore, we're now also supporting to deploy Linux ARM builds, so Raspberry Pi: here we are!
@@ -56,6 +58,7 @@ The latest version of dependencies can, as always, be found [here](/dev/versions
 This is basically the same as for pages. In additon:
 
 - Tags can be added, to group different articles (so far only used for changelogs)
+- The categoriy should be set as "news", so the generated links all have /news/ in front of them.
 - Authors can be added:
    1. Set `show_author: true`
    2. Specify the author's GitHub _username_: `author_username: "crykn"`

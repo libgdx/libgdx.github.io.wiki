@@ -6,5 +6,5 @@ The minimal mistakes theme, that is used here, also supports some nice features 
    - Breadcrumbs
    - Carousel (configured in _data/carousel.yml)
 - Changes to existing style classes, etc.:
-   - An author note on top of posts (_includes/post__metadata.html)
+   - An author note on top of posts (_includes/page__metadata.html)
    - Custom wide2 stye to disable the left sidebar (in _sass/minimal-mistakes.scss)

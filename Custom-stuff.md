@@ -8,4 +8,4 @@ The minimal mistakes theme, that is used here, also supports some nice features 
 - Changes to existing style classes, etc.:
    - An author note on top of posts (_includes/page__metadata.html)
    - Custom wide2 stye to disable the left sidebar (in _sass/minimal-mistakes.scss)
-   - Custom Footer Links (_includes/footer.md)
+   - Custom Footer Links (_includes/footer.html)

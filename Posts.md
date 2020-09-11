@@ -19,6 +19,8 @@ author_username: "crykn"
 author_displayname: "damios"
 
 categories: news
+tags:
+  - changelog
 ---
 
 The time has come - libGDX 1.9.11 has been released! It contains various different fixes and improvements. Furthermore, we're now also supporting to deploy Linux ARM builds, so Raspberry Pi: here we are!
@@ -36,11 +38,11 @@ The latest version of dependencies can, as always, be found [here](/dev/versions
 This is basically the same as for pages. In additon:
 
 - Tags can be added, to group different articles (so far only used for changelogs)
-- The categoriy should be set as "news", so the generated links all have /news/ in front of them.
+- The category must be set as "news", so the generated links all have /news/ in front of them.
 - Authors can be added:
    1. Set `show_author: true`
    2. Specify the author's GitHub _username_: `author_username: "crykn"`
-   3. Specify the name to display: `author_displayname: "damios"`
+   3. Specify the name to display: `author_displayname: "damios"` (usually the authors name as displayed on his GitHub profile)
 
 <br/>
 

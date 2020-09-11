@@ -1,4 +1,4 @@
-A page is for standalone content that isn't associated with a specific date, such as our "Features" page.
+A page is for standalone content that isn't associated with a specific date, such as our "Features" page or the page describing the usage of our "Setup Tool".
 
 # Example 1
 ```markdown
@@ -34,7 +34,7 @@ This is a very basic example of a Jekyll page:
    - Header: this section enables a header image. The title and the excerpt are rendered on top, the action is rendered as a button.
    - `toc: true`: enables a table of contents; automatically uses the markdown headings
 - **The page content:**
-   - `{% include breadcrumbs.html %}` enables a breadcrumb bar
+   - `{% include breadcrumbs.html %}` enables a breadcrumb bar; see the _includes directory
    - The rest is written in markdown; HTML tags can be used as well
 
 <br/>

@@ -4,10 +4,11 @@ The minimal mistakes theme, that is used here, also supports some nice features 
 ## Custom additions
 - Custom elements (see the _includes directory):
    - Breadcrumbs
-   - Carousel (_includes/carousel.html; configured in _data/carousel.yml)
-   - Status badges (_includes/status.html)
+   - Carousel (configured in _data/carousel.yml)
+   - Status badges
+   - A preview of the latest post with a certain tag
 - Changes to existing style classes, etc.:
    - An author note on top of posts (_includes/page__metadata.html)
    - Custom wide2 stye to disable the left sidebar (in _sass/minimal-mistakes.scss)
    - Custom Footer Links (_includes/footer.html)
-   - Favicons & Meta stuff (_includes/head/custom.html)
+   - Favicons (_includes/head/custom.html)

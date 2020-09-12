@@ -12,6 +12,7 @@ header:
   overlay_filter: "0.5"
   overlay_image: /assets/images/update.jpeg
   caption: "Photo credit: [**Markus Winkler**](https://unsplash.com/photos/cxoR55-bels)"
+  teaser: /assets/images/update.jpeg
 excerpt: "The time has come - libGDX 1.9.11 has been released!"
 
 show_author: true
@@ -39,6 +40,7 @@ This is basically the same as for pages. In additon:
 
 - Tags can be added, to group different articles (so far only used for changelogs)
 - The category must be set as "news", so the generated links all have /news/ in front of them.
+- A teaser image is set in the header section. This image is used on the index to showcase the latest news.
 - Authors can be added:
    1. Set `show_author: true`
    2. Specify the author's GitHub _username_: `author_username: "crykn"`
@@ -48,18 +50,7 @@ This is basically the same as for pages. In additon:
 
 # Specific Types of Posts
 ## Changelogs
-If you're adding a new changelog post, please don't forget to update the link in the frontmatter of index.html: 
-
-```markdown
-feature_row3:
-  - image_path: /assets/images/update.jpeg
-    alt: "Latest version"
-    title: "libGDX 1.9.11"
-    excerpt: 'The latest version of libGDX, 1.9.11, has been released on 22 July 2020. Among various fixes and improvements it contains support for Linux ARM builds, which allows libGDX apps to be deployed on Rasperry Pis.'
-    url: "/news/2020/07/gdx_1_9_11"
-    btn_label: "See the full changelog"
-    btn_class: "btn--primary"
-```
+If you're adding a new changelog post, please don't forget to set the `changelog` tag. The link & text on the index page is automatically updated.
 
 ## Game Jam Announcements
 If you're adding a new game jam announcement, please don't forget to also update the community/jams/ page.

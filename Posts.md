@@ -53,10 +53,10 @@ This is basically the same as for pages. In additon:
 - If you're adding a new changelog post, please don't forget to set the `changelog` tag. The link & text on the index page is automatically updated. 
 - The `excerpt` in a a changelog post must include a short description/introduction that is around 200 characters long.
 - Also, the _data/versions.json file must be updated.
-- The roadmap page has to be adapted as well!
+- The roadmap page has to be adapted as well! And don't forget to change the "Last updated" date at the bottom.
 
 ## Status Reports
-- Status Reports posts must include the `devlog` tag.
+- Status Report posts must include the `devlog` tag.
 
 ## Game Jam Announcements
 - If you're adding a new game jam announcement, please don't forget to also update the community/jams/ page.

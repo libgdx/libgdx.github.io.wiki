@@ -5,8 +5,9 @@ The minimal mistakes theme, that is used here, also supports some nice features 
 - Custom elements (see the _includes directory):
    - Breadcrumbs
    - Carousel (configured in _data/carousel.yml)
-   - Status badges
-   - A preview of the latest post with a certain tag
+   - Status badges (used in the roadmap)
+   - A list element (used on the features page)
+   - A preview of the latest post with a certain tag (used on index)
 - Changes to existing style classes, etc.:
    - An author note on top of posts (_includes/page__metadata.html)
    - Custom wide2 stye to disable the left sidebar (in _sass/minimal-mistakes.scss)

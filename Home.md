@@ -8,3 +8,4 @@ Our site is a [Jekyll](https://jekyllrb.com/docs/github-pages/) blog, hosted via
    - [[Posts]]
    - [[Custom Stuff]]
 - [[PR Process]]: How can I get a change onto the site?
+   - [[Community Showcases]]

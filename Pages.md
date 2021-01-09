@@ -1,4 +1,6 @@
-A page is for standalone content that isn't associated with a specific date, such as our "Features" page or the page describing the usage of our "Setup Tool".
+A page is a `.md` (or `.html`) file for our website. It is used for standalone content that isn't associated with a specific date (which is the difference to a _post_). Pages are, for example, our [features overview](https://libgdx.com/features/) or our [documentation](https://libgdx.com/dev/simple_game/).
+
+Pages are all placed within the [_pages](https://github.com/libgdx/libgdx.github.io/tree/master/_pages) directory, and, if needed, organised in sub-folders.
 
 # Example 1
 ```markdown
@@ -27,15 +29,15 @@ If this is your **first time** using [libGDX](https://libgdx.github.io), you're 
 ```
 
 This is a very basic example of a Jekyll page:
-- **Frontmatter:**
-   - First, a permalink for the site is set: `permalink: /dev/setup/`
+- **Front matter:** The Front matter is a snippet of YAML which sits between two triple-dashed lines (`---`) right at the top of a file. Front matter is used to set variables for the page.
+   - First, a permalink for the site is set: `permalink: /dev/setup/`. This page could now be accessed under `https://libgdx.com/dev/setup/`.
    - Then the page is given a title: `title: "Setup"`. This title is render on top of the header (see below)
-   - `classes: wide2` sets the used css classes. `wide2` should always be used, if there is no sidebar.
-   - Header: this section enables a header image. The title and the excerpt are rendered on top, the action is rendered as a button.
-   - `toc: true`: enables a table of contents; automatically uses the markdown headings
+   - `classes: wide2` sets the used css classes. If there is no sidebar, `wide2` should be used.
+   - `header`: this section enables a header image. The `title` and the `excerpt` are rendered on top, the `action` is rendered as a button.
+   - `toc: true`: enables a table of contents; automatically uses the markdown headings of the site
 - **The page content:**
-   - `{% include breadcrumbs.html %}` enables a breadcrumb bar; see the _includes directory
-   - The rest is written in markdown; HTML tags can be used as well
+   - `{% include breadcrumbs.html %}` enables a breadcrumb bar; see [[here|Custom stuff]]. This is a [Liquid](https://jekyllrb.com/docs/liquid/) expression, which allows including more complex widgets.
+   - The rest is written in markdown (see [here](https://guides.github.com/features/mastering-markdown/) for a short guide), but HTML tags can be used as well
 
 <br/>
 

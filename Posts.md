@@ -41,7 +41,7 @@ The latest version of dependencies can, as always, be found [here](/dev/versions
 
 This is basically the same as for pages. In additon:
 
-- Tags can be added, to group different articles (so far only used for `changelogs` and `devlogs`)
+- Tags can be added, to group different articles (so far only used for `changelog`s and `devlog`s)
 - The category must be set as "news", so the generated links all have /news/ in front of them!
 - A teaser image is set in the header section. This image is used on the index to showcase the latest news.
 - Authors can be added:

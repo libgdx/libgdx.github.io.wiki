@@ -1,6 +1,9 @@
-A post is a blog post associated with a specific date. See the [[Pages]] entry for some general introduction into how Jekyll sites are structured.
+A post is a blog entry associated with a specific date. Posts are placed in the [_posts](https://github.com/libgdx/libgdx.github.io/tree/master/_posts) directory and named according to the YEAR-MONTH-DAY-title.md format. Setting a date in the future allows scheduling posts (note: a rebuild of the site has be triggered after the scheduled date has arrived).
 
-The date, when a post is to be published, is set via the file name of a new post. Setting a date in the future allows scheduling posts.
+Example: `2021-07-20-devlog_25-super-cool-stuff.md`
+
+See the [[Pages]] wiki article for some general introduction into how Jekyll sites are structured.
+
 
 # Example
 ```markdown
@@ -38,8 +41,8 @@ The latest version of dependencies can, as always, be found [here](/dev/versions
 
 This is basically the same as for pages. In additon:
 
-- Tags can be added, to group different articles (so far only used for changelogs)
-- The category must be set as "news", so the generated links all have /news/ in front of them.
+- Tags can be added, to group different articles (so far only used for changelogs & devlogs)
+- The category must be set as "news", so the generated links all have /news/ in front of them!
 - A teaser image is set in the header section. This image is used on the index to showcase the latest news.
 - Authors can be added:
    1. Set `show_author: true`
@@ -50,10 +53,10 @@ This is basically the same as for pages. In additon:
 
 # Specific Types of Posts
 ## Changelogs
-- If you're adding a new changelog post, please don't forget to set the `changelog` tag. The link & text on the index page is automatically updated. 
-- The `excerpt` in a a changelog post must include a short description/introduction that is around 200 characters long.
+- If you're adding a new changelog post, please don't forget to set the `changelog` tag. This is used to automatically update the link & text on the index page. 
+- The `excerpt` in a a changelog post must include a short description/introduction that is around 200 characters long. This is displayed on the index page.
 - Also, the _data/versions.json file must be updated.
-- The roadmap page has to be adapted as well! And don't forget to change the "Last updated" date at the bottom.
+- The roadmap page has to be adapted as well. And don't forget to change the "Last updated" date at the bottom!
 
 ## Status Reports
 - Status Report posts must include the `devlog` tag.

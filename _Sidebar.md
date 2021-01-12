@@ -1,14 +1,14 @@
-### [[Deploying locally]]
+#### [[Deploying locally]]
 
-### [[Basics]]
+#### [[Basics]]
 - [[Pages]]
 - [[Posts]]
 
-### **Formatting & Features
+#### Formatting & Features
 - [[Markdown, HTML and Liquid]]
 - [[Minimal Mistakes]]
 - [[Custom Additions]]
 
-### Contributing
+#### Contributing
 - [[Submitting a PR|PR Process]]
 - [[Community Showcases]]

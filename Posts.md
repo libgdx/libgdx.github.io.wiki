@@ -22,9 +22,10 @@ show_author: true
 author_username: "crykn"
 author_displayname: "damios"
 
-categories: news
 tags:
   - changelog
+
+categories: news
 ---
 
 The time has come - libGDX 1.9.11 has been released! It contains various different fixes and improvements. Furthermore, we're now also supporting to deploy Linux ARM builds, so Raspberry Pi: here we are!
@@ -53,7 +54,7 @@ This is basically the same as for pages. In additon:
 
 # Specific Types of Posts
 ## Changelogs
-- If you're adding a new changelog post, please don't forget to set the `changelog` tag. This is used to automatically update the link & text on the index page. 
+- If you're adding a new changelog post, please don't forget to set the `changelog` tag. This is used to automatically update the link & text on the index page.
 - The `excerpt` in a a changelog post must include a short description/introduction that is around 200 characters long. This is displayed on the index page.
 - Also, the _data/versions.json file must be updated.
 - The roadmap page has to be adapted as well. And don't forget to change the "Last updated" date at the bottom!

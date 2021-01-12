@@ -61,4 +61,4 @@ feature_row2:
 {% include feature_row id="feature_row2" type="right" %}
 ```
 
-In this example, a feature_row is used. This is offered by the [minimal mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/helpers/#feature-row). 
+In this example, a feature row is used. This is offered by the [Minimal Mistakes theme](https://mmistakes.github.io/minimal-mistakes/docs/helpers/#feature-row).

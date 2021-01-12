@@ -1,14 +1,14 @@
-To test your changes locally, you have to deploy jekyll on your machine. This can be done in the following way:
+After you have [forked](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/fork-a-repo) our repository, [cloned it to your local machine](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/cloning-a-repository) and done some changes, you'll surely want to see the results of your work. To do so, you'll have to deploy the website locally on your machine. This can be done as follows:
 
 
 1. Install a full Ruby development environment as described in the official [jekyll guide](https://jekyllrb.com/docs/installation/).
-2. Install Jekyll and [bundler](https://jekyllrb.com/docs/ruby-101/#bundler) [gems](https://jekyllrb.com/docs/ruby-101/#gems):
+2. Install Jekyll and [bundler](https://jekyllrb.com/docs/ruby-101/#bundler) gems:
 
 ```
 gem install jekyll bundler
 ```
 
-3. In your working directory, install the other dependencies of the gemfile:
+3. In your working directory (this is where you cloned the website to), install the other dependencies of the gemfile:
 
 ```
 bundle install

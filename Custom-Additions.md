@@ -1,0 +1,77 @@
+# Custom Elements
+We also have some custom elements, which are located in the [_includes](https://github.com/libgdx/libgdx.github.io/tree/master/_includes) directory.
+
+## Breadcrumbs
+- Translates the permalink into a breadcrumb
+- `{% include breadcrumbs.html %}`
+
+## Carousel
+**Front matter:**
+```YAML
+---
+carousel_elements:
+    - image: assets/images/index_showcase/game0.png
+      title: Pathway <br/>by Robotality                           # optional
+      link: https://store.steampowered.com/app/546430/Pathway/    # optional
+    - image: assets/images/index_showcase/game1.png
+      title: Residual <br/>by Orangepixel                         # optional
+      link: https://store.steampowered.com/app/1290780/Residual/  # optional
+---
+```
+
+**HTML:**
+```html
+<div style="max-width: 545px; margin-left: auto; margin-right: auto;">
+      {% include carousel.html elements=page.carousel_elements height="103.8" unit="%" duration="7" control_color="#373737" %}
+</div>
+```
+- `control_color` is optional; it changes the color of the controls
+
+## Status badges
+- Used in the roadmap
+- `{% include status.html is='planned' %}`
+
+## List Elements
+- Allows using unordered lists (`<ul>`) inside HTML tags, while retaining the ability to format them in Markdown
+- Supports two levels of nesting
+- Used on the features page
+- `{% include list.html title="Audio" items=page.list1 %}`, where `list1` is defined in the frontmatter as:
+
+```YAML
+---
+list1:
+  - "Cool element on lvl 1"
+  - "Even better element"
+  - a:                         # optional; name irrelevant
+    title: "Title of lvl 2"
+    items:
+      - "First element on lvl 2"
+      - "Whatever"
+---
+```
+
+## Tag Preview
+- Previews the latest post with a certain tag
+- Used on index
+-  `{% include tag_preview.html tag="changelog" type="left" %}`; also configured via the frontmatter as follows:
+
+```YAML
+---
+tag_preview:
+    image_path: /assets/images/update.jpeg
+    alt: "image description"
+    btn_label: "Just do it!"
+    btn_class: "btn--primary"
+---
+```
+
+### Other Elements
+- setup_flowchart
+
+<br/>
+
+# Notable changes to existing classes, etc.
+- An author note on top of posts (_includes/page__metadata.html)
+- Custom `wide2` stye to disable the left sidebar (in _sass/minimal-mistakes.scss)
+- Custom Footer Links (_includes/footer.html)
+- Favicons (_includes/head/custom.html)

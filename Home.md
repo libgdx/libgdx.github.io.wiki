@@ -1,11 +1,15 @@
-Welcome to the libgdx.github.io wiki! 
+![](https://libgdx.com/assets/images/logo.png)
 
-Our site is a [Jekyll](https://jekyllrb.com/docs/github-pages/) blog, hosted via GitHub Pages. If you want to contribute, please take a look at the entries below:
+**Welcome to the libgdx.github.io wiki!** The following pages are intended to give you a general understanding of how our website works.
 
-- [[Deploying locally]]: Testing changes on your own machine
-- [[How the Site Works]]
+- **[[Deploying locally]]**: Testing changes on your own machine
+- **[[Basics]]**
    - [[Pages]]
    - [[Posts]]
-   - [[Custom Stuff]]
-- [[PR Process]]: How can I get a change onto the site?
+- **Formatting & Features**
+   - [[Markdown, HTML and Liquid]]
+   - [[Minimal Mistakes]]
+   - [[Custom Additions]]
+- **Contributing**
+   - [[Submitting a PR|PR Process]]
    - [[Community Showcases]]

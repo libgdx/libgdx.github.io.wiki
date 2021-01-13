@@ -36,7 +36,7 @@ This is a very basic example of a Jekyll page:
    - `header`: this section enables a header image. The `title` and the `excerpt` are rendered on top, the `action` is rendered as a button.
    - `toc: true`: enables a table of contents; automatically uses the markdown headings of the site
 - **The page content:**
-   - `{% include breadcrumbs.html %}` enables a breadcrumb bar; see [[here|Custom stuff]]. This is a [Liquid](https://jekyllrb.com/docs/liquid/) expression, which allows including more complex widgets.
+   - `{% include breadcrumbs.html %}` enables a breadcrumb bar; see [[here|Custom Additions]]. This is a [Liquid](https://jekyllrb.com/docs/liquid/) expression, which allows including more complex widgets.
    - The rest is written in markdown (see [here](https://guides.github.com/features/mastering-markdown/) for a short guide), but HTML tags can be used as well
 
 <br/>

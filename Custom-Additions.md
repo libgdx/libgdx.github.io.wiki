@@ -29,6 +29,7 @@ carousel_elements:
 
 ## Status badges
 - Used in the roadmap
+- Supports `planned`, `wip`, `close` and `done`
 - `{% include status.html is='planned' %}`
 
 ## List Elements
@@ -40,12 +41,12 @@ carousel_elements:
 ```YAML
 ---
 list1:
-  - "Cool element on lvl 1"
-  - "Even better element"
+  - "**Cool element on lvl 1**"
+  - "Even _better_ element"
   - a:                         # optional; name irrelevant
     title: "Title of lvl 2"
     items:
-      - "First element on lvl 2"
+      - "First [element](https://libgdx.com) on lvl 2"
       - "Whatever"
 ---
 ```

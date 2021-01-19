@@ -28,6 +28,9 @@ tags:
 categories: news
 ---
 
+If you are looking for past changelogs, check out [this](/news/changelog/) page.
+{: .notice--primary .no-top-margin }
+
 The time has come - libGDX 1.9.11 has been released! It contains various different fixes and improvements. Furthermore, we're now also supporting to deploy Linux ARM builds, so Raspberry Pi: here we are!
 
 ![](/assets/images/posts/2020-07-22/rpi.png)

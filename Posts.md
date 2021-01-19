@@ -36,7 +36,7 @@ The time has come - libGDX 1.9.11 has been released! It contains various differe
 ![](/assets/images/posts/2020-07-22/rpi.png)
 
 The latest version of dependencies can, as always, be found [here](/dev/versions/).
-{: .notice--primary}
+{: .notice--info}
 
 ### A few notable changes:
 - Update to [MobiVM 2.3.8](https://www.patreon.com/posts/mobivm-2-3-8-new-31697037)

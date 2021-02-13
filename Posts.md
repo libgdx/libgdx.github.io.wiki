@@ -56,14 +56,17 @@ This is basically the same as for pages. In additon:
 <br/>
 
 # Specific Types of Posts
-## Changelogs
+### Changelogs
 - If you're adding a new changelog post, please don't forget to set the `changelog` tag. This is used to automatically update the link & text on the index page.
-- The `excerpt` in a a changelog post must include a short description/introduction that is around 200 characters long. This is displayed on the index page.
+- The `excerpt` in a changelog post must include a short description/introduction that is around 200 characters long. This is displayed on the index page.
 - Also, the _data/versions.json file must be updated.
 - The roadmap page has to be adapted as well. And don't forget to change the "Last updated" date at the bottom!
 
-## Status Reports
-- Status Report posts must include the `devlog` tag.
+### Community Showcases
+- See [[here|Community Showcases]]
 
-## Game Jam Announcements
+### Game Jam Announcements
 - If you're adding a new game jam announcement, please don't forget to also update the community/jams/ page.
+
+### Status Reports
+- Status Report posts must include the `devlog` tag.

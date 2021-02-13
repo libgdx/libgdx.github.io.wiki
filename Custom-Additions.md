@@ -43,7 +43,7 @@ carousel_elements:
 list1:
   - "**Cool element on lvl 1**"
   - "Even _better_ element"
-  - a:                         # optional; name irrelevant
+  - a:                         # optional second level; name irrelevant
     title: "Title of lvl 2"
     items:
       - "First [element](https://libgdx.com) on lvl 2"
@@ -66,7 +66,7 @@ tag_preview:
 ---
 ```
 
-### Other Elements
+## Other Elements
 - setup_flowchart
 
 <br/>

@@ -16,6 +16,6 @@ Community Showcases are a single [[post|Posts]] on the blog, giving an overview 
 
 **If you have been accepted to showcase your project**, there are two ways how you can send your post to us:
 - Either send the text and any images you'd like to include to the responsible contributor via Discord,
-- Or fork this repository, draft your showcase post and create a PR. This PR will then be reviewed and timely merged by the contributors team.
+- Or fork this repository, draft your showcase post and create a PR. This PR will then be reviewed and timely merged by the contributors team. For instructions on how to view your showcase locally, head [[here|Deploying locally]].
 
 In both cases, you can familiarise yourself with the markdown syntax and any cool formatting options you might want to utilise (e.g. carousels or feature rows) by looking through the wiki and the already existing showcases in this repository.

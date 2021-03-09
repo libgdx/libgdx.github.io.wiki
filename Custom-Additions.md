@@ -76,3 +76,4 @@ tag_preview:
 - Custom `wide2` stye to disable the left sidebar (in _sass/minimal-mistakes.scss)
 - Custom Footer Links (_includes/footer.html)
 - Favicons (_includes/head/custom.html)
+- A dark mode (_includes/head.html, _includes/masthead.html, assets/css/main2.scss)

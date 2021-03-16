@@ -12,7 +12,7 @@ If you yourself want to participate, there are some broad criteria for libraries
 If you are interested in participating and positive that you fulfil these criteria, contact us on [Discord](https://libgdx.com/community/discord/). Please be aware, that there may be other community members scheduled to post their Community Showcases before you, so you may need to wait a few weeks before you'll get your chance.
 
 # Creating a showcase
-Community Showcases are a single [[post|Posts]] on the blog, giving an overview of the features a library/tool offers (screenshots, demos and videos are very welcome!) and providing examples of how any of us libGDX users can profit from using that very project. Just take a look at some of the already existing showcases to get an idea of what we are looking for.
+Community Showcases are a single [[post|Posts]] on the blog, giving an overview of the features a library/tool offers (screenshots, demos and videos are very welcome!) and providing examples of how any of us libGDX users can profit from using that very project. For inspiration just take a look at some of the already existing showcases.
 
 **If you have been accepted to showcase your project**, there are two ways how you can send your post to us:
 - Either send the text and any images you'd like to include to the responsible contributor via Discord,

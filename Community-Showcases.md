@@ -23,7 +23,7 @@ In both cases, you can familiarise yourself with the markdown syntax and any coo
 ## Step by step
 
 1. First, you need to [fork](https://docs.github.com/en/free-pro-team@latest/github/getting-started-with-github/fork-a-repo) this repository and [clone it to your local machine](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/cloning-a-repository).
-2. Next up, it is a good idea to try to deploy the website on your local machine. This allows you to any changes you make live. Instructions can be found [[here|Deploying locally]].
+2. Next up, it is a good idea to try to deploy the website on your local machine. This allows you to see any changes you make live. Instructions can be found [[here|Deploying locally]].
 3. Now you can start creating your showcase. Your showcase is a single [[post|Posts]] on the official blog. First up, you need to create a file in the __posts_ directory named according to the `YEAR-MONTH-DAY-title.md` format. Example: `2021-07-20-skin-composer.md`. (Note: If your date is in the future, be sure to launch your local server with the `--future` parameter!)
 4. This new file should look like this:
 

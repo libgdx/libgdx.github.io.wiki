@@ -55,7 +55,7 @@ In both cases, you can familiarise yourself with the markdown syntax and any coo
 ```
 
 5. Be sure to replace anything in square brackets! 
-6. Any images you want to use should be placed in a subfolder of _assets/images/posts/_. Accordingly, the teaser URL in the frontmatter above should look like this: `/assets/images/posts/2021-07-20/header.png`
+6. Any images you want to use should be placed in a subfolder of _assets/images/posts/_. Accordingly, the teaser URL in the frontmatter above (which is the thumbnail used for your post) should look like this: `/assets/images/posts/2021-07-20/header.png`
 7. After the `<div>` block you can start writing your showcase. If you are interested in ways to format your post or in adding images or videos, be sure to check out the rest of this wiki!
 
 

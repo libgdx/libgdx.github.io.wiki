@@ -59,7 +59,7 @@ This is basically the same as for pages. In additon:
 ### Changelogs
 - If you're adding a new changelog post, please don't forget to set the `changelog` tag. This is used to automatically update the link & text on the index page.
 - The `excerpt` in a changelog post must include a short description/introduction that is around 200 characters long. This is displayed on the index page.
-- Also, the _data/versions.json file must be updated.
+- Also, the _data/versions.json file must be updated (see [here](https://github.com/libgdx/libgdx/blob/master/extensions/gdx-setup/src/com/badlogic/gdx/setup/DependencyBank.java)).
 - The roadmap page has to be adapted as well. And don't forget to change the "Last updated" date at the bottom!
 - Furthermore, the [setup tool download](https://github.com/libgdx/libgdx.github.io/tree/master/assets/downloads/legacy_setup) needs to be brought up to date.
 

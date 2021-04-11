@@ -34,13 +34,10 @@ In both cases, you can familiarise yourself with the markdown syntax and any coo
  classes: wide2
  header:
    teaser: [IMAGE URL, see note 6 below]
-   actions:
-     - label: "[TOOL_NAME]"
-       url: "[URL TO REPO/WEBSITE]"
 
  show_author: true
- author_username: "[USER NAME OF AUTHOR ON GITHUB]"
- author_displayname: "[AUTHOR NAME TO DISPLAY]"
+ author_username: "[USER NAME OF AUTHOR ON GITHUB; is used to link to his/her profile]"
+ author_displayname: "[NAME THAT IS ACTUALLY DISPLAYED AS AUTHOR]"
 
  categories: news
  ---

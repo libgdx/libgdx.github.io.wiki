@@ -50,7 +50,7 @@ This is basically the same as for pages. In additon:
 - A teaser image is set in the header section. This image is used on the index to showcase the latest news.
 - Authors can be added:
    1. Set `show_author: true`
-   2. Specify the author's GitHub _username_: `author_username: "crykn"`
+   2. Specify the author's GitHub _username_: `author_username: "crykn"`. This is used to link to the author's profile on GitHub.
    3. Specify the name to display: `author_displayname: "damios"` (usually the authors name as displayed on his GitHub profile)
 
 <br/>

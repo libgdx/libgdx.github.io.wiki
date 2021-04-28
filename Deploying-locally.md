@@ -33,6 +33,6 @@ which outputs:
 >  Server running... press ctrl-c to stop.
 ```
 
-If you want to display scheduled sites as well add a `--future` parameter at the end: `bundle exec jekyll serve --future`.
+If you want to display scheduled sites as well, add a `--future` parameter at the end: `bundle exec jekyll serve --future`. To enable other devices in your local network to connect to the site as well, add a `--host 0.0.0.0` parameter.
 
 5. Preview your local site at: [http://localhost:4000](http://localhost:4000). The website is automatically rebuilt after modifying a file.

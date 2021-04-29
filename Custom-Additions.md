@@ -25,7 +25,7 @@ carousel_elements:
       {% include carousel.html elements=page.carousel_elements height="103.8" unit="%" duration="7" control_color="#373737" %}
 </div>
 ```
-- `control_color` is optional; it changes the color of the controls
+- `control_color` is optional; it changes the color of the controls; the default is `#fafafa` (light grey)
 
 ## Status badges
 - Used in the roadmap

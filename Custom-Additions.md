@@ -73,7 +73,7 @@ tag_preview:
 
 # Notable changes to existing classes, etc.
 - An author note on top of posts (_includes/page__metadata.html)
-- Custom `wide2` stye to disable the left sidebar (in _sass/minimal-mistakes.scss)
+- Added a custom `wide2` and `wide3` style (and adapted the default `wide` style), which should be used depending on which sidebar is disabled (in _sass/minimal-mistakes.scss)
 - Custom Footer Links (_includes/footer.html)
 - Favicons (_includes/head/custom.html)
 - A dark mode (_includes/head.html, _includes/masthead.html, assets/css/main2.scss)

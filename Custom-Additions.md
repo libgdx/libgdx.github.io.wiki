@@ -5,6 +5,8 @@ We also have some custom elements, which are located in the [_includes](https://
 - Translates the permalink into a breadcrumb
 - `{% include breadcrumbs.html %}`
 
+![](images/breadcrumbs.png)
+
 ## Carousel
 **Front matter:**
 ```YAML
@@ -26,11 +28,16 @@ carousel_elements:
 </div>
 ```
 - `control_color` is optional; it changes the color of the controls; the default is `#fafafa` (light grey)
+- `title` is used to show a button (which leads to `link`), when the user hovers over the gallery image; to disable the over effect, don't specify `title`
+
+![](images/carousel.png)
 
 ## Status badges
 - Used in the roadmap
 - Supports `planned`, `wip`, `close` and `done`
 - `{% include status.html is='planned' %}`
+
+![](images/status_badges.png)
 
 ## List Elements
 - Allows using unordered lists (`<ul>`) inside HTML tags, while retaining the ability to format them in Markdown
@@ -51,6 +58,8 @@ list1:
 ---
 ```
 
+![](images/list_elements.png)
+
 ## Tag Preview
 - Previews the latest post with a certain tag
 - Used on index
@@ -66,13 +75,18 @@ tag_preview:
 ---
 ```
 
+![](images/tag_preview.png)
+
 ## Other Elements
 - setup_flowchart
+
+![](images/setup_flowchart.png)
 
 <br/>
 
 # Theme overrides, etc.
 - An author note on top of posts (_includes/page__metadata.html)
+  ![](images/author_note.png)
 - Added a custom `wide2` and `wide3` style (and adapted the default `wide` style), which should be used depending on which sidebar is disabled (in _sass/minimal-mistakes.scss)
 - Custom Footer Links (_includes/footer.html)
 - Favicons (_includes/head/custom.html)

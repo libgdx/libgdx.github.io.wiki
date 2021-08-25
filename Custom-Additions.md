@@ -29,9 +29,9 @@ carousel_elements:
 </div>
 ```
 - `control_color` is optional; it changes the color of the controls; the default is `#fafafa` (light grey)
-- `title` is used to show a button (which leads to `link`), when the user hovers over the gallery image; to disable the over effect, don't specify `title`
+- `title` is used to show a button (which leads to `link`), when the user hovers over the gallery image; to disable the hover effect, don't specify `title`
 
-**Example:**
+**Example (while hovering):**
 ![](images/carousel.png)
 
 ## Status badges

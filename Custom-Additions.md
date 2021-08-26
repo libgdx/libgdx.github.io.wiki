@@ -21,6 +21,7 @@ carousel_elements:
       link: https://store.steampowered.com/app/1290780/Residual/  # optional
 ---
 ```
+- `title` is used to show a button (which leads to `link`), when the user hovers over the gallery image; to disable the hover effect, don't specify `title`
 
 **HTML:**
 ```html
@@ -29,7 +30,7 @@ carousel_elements:
 </div>
 ```
 - `control_color` is optional; it changes the color of the controls; the default is `#fafafa` (light grey)
-- `title` is used to show a button (which leads to `link`), when the user hovers over the gallery image; to disable the hover effect, don't specify `title`
+
 
 **Example (while hovering):**
 ![](images/carousel.png)

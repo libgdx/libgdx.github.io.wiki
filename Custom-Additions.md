@@ -62,7 +62,7 @@ list1:
 ---
 ```
 
-**Example:**
+**Example of three lists inside responsive `<div>` tags:**
 ![](images/list_elements.png)
 
 ## Tag Preview

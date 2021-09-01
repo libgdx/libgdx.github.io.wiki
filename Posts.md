@@ -68,6 +68,7 @@ This is basically the same as for pages. In additon:
 
 ### Game Jam Announcements
 - If you're adding a new game jam announcement, please don't forget to also update the community/jams/ page.
+- To obtain the jam trailer's thumbnail, use `https://img.youtube.com/vi/[VIDEO-ID]/mqdefault.jpg` 
 
 ### Status Reports
 - Status Report posts must include the `devlog` tag.

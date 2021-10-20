@@ -1,5 +1,5 @@
 # Custom Elements
-We also have some custom elements, which are located in the [_includes](https://github.com/libgdx/libgdx.github.io/tree/master/_includes) directory.
+We also have some custom elements, which are located in the [_includes](https://github.com/libgdx/libgdx.github.io/tree/dev/_includes) directory.
 
 ## Breadcrumbs
 - Translates the permalink into a breadcrumb
@@ -101,4 +101,7 @@ tag_preview:
 <br/>
 
 # Jekyll Plugins
-- WIP, see [#36](https://github.com/libgdx/libgdx.github.io/pull/36)
+Our custom Jekyll plugins are located in the [_plugins](https://github.com/libgdx/libgdx.github.io/blob/dev/_plugins) directory.
+
+## `libgdx_fetch_versions`
+Upon deployment of the page, this plugin automatically fetches the libGDX version data, which is provided [here](https://libgdx.com/dev/versions/) and [here](https://libgdx.com/service/versions.json).

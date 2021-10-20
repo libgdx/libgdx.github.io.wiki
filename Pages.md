@@ -1,6 +1,6 @@
 A page is a `.md` (or `.html`) file for our website. It is used for standalone content that isn't associated with a specific date (which is the difference to a _post_). Pages are, for example, our [features overview](https://libgdx.com/features/) or our [documentation](https://libgdx.com/dev/simple_game/).
 
-Pages are all placed within the [_pages](https://github.com/libgdx/libgdx.github.io/tree/master/_pages) directory, and, if needed, organised in sub-folders.
+Pages are all placed within the [_pages](https://github.com/libgdx/libgdx.github.io/tree/dev/_pages) directory, and, if needed, organised in sub-folders.
 
 # Example 1
 ```markdown

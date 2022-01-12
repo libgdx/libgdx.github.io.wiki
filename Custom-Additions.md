@@ -97,6 +97,7 @@ tag_preview:
 - Custom Footer Links (_includes/footer.html)
 - Favicons (_includes/head/custom.html)
 - A [dark mode](https://github.com/mmistakes/minimal-mistakes/discussions/2033#discussioncomment-460914) (_includes/head.html, _includes/masthead.html, assets/css/main2.scss)
+- A modified version of the theme for [wiki pages](https://github.com/libgdx/libgdx.github.io/pull/65) (_sass/wiki.scss, _layouts/default_wiki.html, _layouts/wiki.html)
 
 <br/>
 

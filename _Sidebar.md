@@ -12,3 +12,4 @@
 #### Contributing
 - [[Submitting a PR|PR Process]]
 - [[Community Showcases]]
+- [Wiki Pages](https://libgdx.com/wiki/misc/wiki-style-guide)

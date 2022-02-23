@@ -91,13 +91,15 @@ tag_preview:
 <br/>
 
 # Theme overrides, etc.
-- An author note on top of posts (_includes/page__metadata.html):
+- An **author note** on top of posts (_includes/page__metadata.html):
   ![](images/author_note.png)
-- Added a custom `wide2` and `wide3` style (and adapted the default `wide` style), which should be used depending on which sidebar is disabled (in _sass/minimal-mistakes.scss)
-- Custom Footer Links (_includes/footer.html)
-- Favicons (_includes/head/custom.html)
-- A [dark mode](https://github.com/mmistakes/minimal-mistakes/discussions/2033#discussioncomment-460914) (_includes/head.html, _includes/masthead.html, assets/css/main2.scss)
-- A modified version of the theme for [wiki pages](https://github.com/libgdx/libgdx.github.io/pull/65) (_sass/wiki.scss, _layouts/default_wiki.html, _layouts/wiki.html)
+- Added a **custom** `wide2` and `wide3` **style** (and adapted the default `wide` style), which should be used depending on which sidebar is disabled (_sass/minimal-mistakes.scss): `wide` should be used if there is only a left sidebar; `wide2` utilizes the full page size when both sidebars are disabled; `wide3` handles the situation when there is only a right sidebar
+- Custom **Footer Links** (_includes/footer.html)
+- **Favicons** (_includes/head/custom.html)
+- A **[dark mode](https://github.com/mmistakes/minimal-mistakes/discussions/2033#discussioncomment-460914)** (_includes/head.html, _includes/masthead.html, assets/css/main2.scss), which is automatically enabled according to the user's OS or browser settings
+- A modified version of the **theme for [wiki pages](https://github.com/libgdx/libgdx.github.io/pull/65)** (_sass/wiki.scss, _layouts/default_wiki.html, _layouts/wiki.html); see also _includes/wiki_index.md and _includes/wiki_sidebar.md
+- Automatically generated **meta descriptions for wiki pages** (_includes/seo.html): if no `description` or `excerpt` is specified for a wiki pages, the first 30 words of a page are used as meta description by default. However, there is one caveat with this automatic description generation: it processes the post content at a time when liquid tags are not yet parsed. So any wiki page that has liquid tags in their first few paragraphs should set a custom descriptions.
+- A **simple search feature for wiki pages** (wiki/search.md, _includes/wiki_masthead.html); it uses [Lunr](https://lunrjs.com/) to index the full page content of the wiki pages
 
 <br/>
 

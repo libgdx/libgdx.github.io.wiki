@@ -35,12 +35,17 @@ The time has come - libGDX 1.9.11 has been released! It contains various differe
 
 ![](/assets/images/posts/2020-07-22/rpi.png)
 
-The latest version of dependencies can, as always, be found [here](/dev/versions/).
-{: .notice--info}
-
 ### A few notable changes:
 - Update to [MobiVM 2.3.8](https://www.patreon.com/posts/mobivm-2-3-8-new-31697037)
 - Update to [LWJGL 3.2.3](https://github.com/LWJGL/lwjgl3/releases/tag/3.2.3)
+
+[...]
+
+### Full changelog
+Updating your Gradle project is straight-forward: Check out the instructions [on the wiki](/wiki/articles/updating-libgdx)! The latest version of dependencies can, as always, be found [here](/dev/versions/).
+{: .notice--info}
+
+[...]
 ```
 
 This is basically the same as for pages. In additon:
@@ -60,7 +65,7 @@ This is basically the same as for pages. In additon:
 - If you're adding a new changelog post, please don't forget to set the `changelog` tag. This is used to automatically update the link & text on the index page.
 - The `excerpt` in a changelog post must include a short description/introduction that is around 200 characters long. This is displayed on the index page.
 - The roadmap page has to be adapted as well. And don't forget to change the "Last updated" date at the bottom!
-- Furthermore, the [setup tool download](https://github.com/libgdx/libgdx.github.io/tree/dev/assets/downloads/legacy_setup) needs to be brought up to date.
+- ~~Furthermore, the [setup tool download](https://github.com/libgdx/libgdx.github.io/tree/dev/assets/downloads/legacy_setup) needs to be brought up to date.~~
 - The version data provided via the API (`https://libgdx.com/service/versions.json`) and shown on the [versions](https://libgdx.com/dev/versions/) page is fetched automatically, whenever the page is deployed.
 
 ### Community Showcases

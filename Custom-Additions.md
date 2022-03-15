@@ -100,7 +100,7 @@ tag_preview:
 - A modified version of the **theme for [wiki pages](https://github.com/libgdx/libgdx.github.io/pull/65)** (_sass/wiki.scss, _layouts/default_wiki.html, _layouts/wiki.html); see also _includes/wiki_index.md and _includes/wiki_sidebar.md
 - Automatically generated **meta descriptions for wiki pages** (_includes/seo.html): if no `description` or `excerpt` is specified for a wiki pages, the first 30 words of a page are used as meta description by default. However, there is one caveat with this automatic description generation: it processes the post content at a time when liquid tags are not yet parsed. So any wiki page that has liquid tags in their first few paragraphs should set a custom descriptions.
 - A **simple search feature for wiki pages** (wiki/search.md, _includes/wiki_masthead.html); it uses [Lunr](https://lunrjs.com/) to index the full page content of the wiki pages
-- A custom **"copy to clipboard" action** (assets/js/clipboard.js; the unminified code can be found [here](https://gist.github.com/crykn/561307b8d70ce104eba0a57f29785e3f))
+- A custom **"copy to clipboard" action** (assets/js/clipboard.js; added to the `after_footer_scripts` in _config.yml; the unminified code can be found [here](https://gist.github.com/crykn/561307b8d70ce104eba0a57f29785e3f))
 <br/>
 
 # Jekyll Plugins

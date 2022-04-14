@@ -44,7 +44,7 @@ In both cases, you can familiarise yourself with the markdown syntax and any coo
 
  <div class="notice--primary">
    <p>
-     Hey everybody! As announced a few months ago, we want to give creators of interesting community projects the opportunity to present their exciting libraries or tools on the official blog. In this <b>Community Showcase</b>, [AUTHOR NAME] is going to present [his/her] <a href="[URL TO REPO/WEBSITE]">[TOOL NAME] library</a>!
+     Hey everybody! As announced last year, we want to give creators of interesting community projects the opportunity to present their exciting libraries or tools on the official blog. In this <b>Community Showcase</b>, [AUTHOR NAME] is going to present [his/her] <a href="[URL TO REPO/WEBSITE]">[TOOL NAME] library</a>!
    </p>
    <p>
      If you are interested in other cool community projects, be sure to check out the <a href="https://github.com/rafaskb/awesome-libgdx#readme">libGDX Awesome List</a> as well. To participate in future showcases, take a look <a href="https://github.com/libgdx/libgdx.github.io/wiki/Community-Showcases">here</a>.

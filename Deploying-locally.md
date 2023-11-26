@@ -15,7 +15,7 @@ gem install jekyll bundler
 bundle install
 ```
 
-4. Run Jekyll locally:
+4. Then you can deploy the Jekyll site locally:
 
 ```
 bundle exec jekyll serve

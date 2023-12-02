@@ -72,8 +72,8 @@ This is basically the same as for pages. In additon:
 - See [[here|Community Showcases]]
 
 ### Game Jam Announcements
-- If you're adding a new game jam announcement, please don't forget to also update the community/jams/ page.
-- To obtain the jam trailer's thumbnail, use `https://img.youtube.com/vi/[VIDEO-ID]/mqdefault.jpg` 
+- Game jam announcements can be generated via GitHub Actions. Open the [`Create Game Jam Post` workflow](https://github.com/libgdx/libgdx.github.io/actions/workflows/jam-post.yml), select `Run wokflow` at the top right and then fill in all the necessary details. Click the green `Run workflow` button to confirm.
+- Don't forget to also update the community/jams/ page.
 
 ### Status Reports
 - Status Report posts must include the `devlog` tag.

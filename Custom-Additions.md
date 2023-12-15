@@ -98,7 +98,7 @@ tag_preview:
 - **Favicons** (_includes/head/custom.html)
 - A **[dark mode](https://github.com/mmistakes/minimal-mistakes/discussions/2033#discussioncomment-460914)** (_includes/head.html, _includes/masthead.html, assets/css/main2.scss), which is automatically enabled according to the user's OS or browser settings
 - A modified version of the **theme for [wiki pages](https://github.com/libgdx/libgdx.github.io/pull/65)** (_sass/wiki.scss, _layouts/default_wiki.html, _layouts/wiki.html); see also _includes/wiki_index.md and _includes/wiki_sidebar.md
-- Automatically generated **meta descriptions for wiki pages** (_includes/seo.html): if no `description` or `excerpt` is specified for a wiki pages, the first 30 words of a page are used as meta description by default. However, there is one caveat with this automatic description generation: it processes the post content at a time when liquid tags are not yet parsed. So any wiki page that has liquid tags in their first few paragraphs should set a custom descriptions.
+- Automatically generated **meta descriptions for wiki pages** (_includes/seo.html): if no `description` or `excerpt` is specified for a wiki pages, the first 30 words of a page are used as meta description by default. However, there is one caveat with this automatic description generation: it processes the post content at a time when liquid tags are not yet parsed. So any wiki page that has liquid tags in their first few paragraphs should set a custom description.
 - A **simple search feature for wiki pages** (wiki/search.md, _includes/wiki_masthead.html); it uses [Lunr](https://lunrjs.com/) to index the full page content of the wiki pages
 - A custom **"copy to clipboard" action** (assets/js/clipboard.js; added to the `after_footer_scripts` in _config.yml; the unminified code can be found [here](https://gist.github.com/crykn/561307b8d70ce104eba0a57f29785e3f))
 <br/>
@@ -107,4 +107,4 @@ tag_preview:
 Our custom Jekyll plugins are located in the [_plugins](https://github.com/libgdx/libgdx.github.io/blob/dev/_plugins) directory.
 
 ## `libgdx_fetch_versions`
-Upon deployment of the page, this plugin automatically fetches the libGDX version data, which is provided [here](https://libgdx.com/dev/versions/) and [here](https://libgdx.com/service/versions.json).
+Upon deployment of the page, this plugin automatically fetches the libGDX version data from the main repo and exposes it [here](https://libgdx.com/dev/versions/) and [here](https://libgdx.com/service/versions.json).

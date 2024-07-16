@@ -42,7 +42,6 @@ If you want to display scheduled sites as well, add a `--future` parameter at th
 
 ## Option 2: Use Docker
 1. Install Docker Desktop on [Windows](https://docs.docker.com/desktop/install/windows-install/) or [macOS](https://docs.docker.com/desktop/install/mac-install/). Alternatively you can install Docker directly [on Linux](https://docs.docker.com/engine/install/).
-
 2. Use `docker-compose up` to start your local server.
 
 ## Result

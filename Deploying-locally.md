@@ -37,12 +37,13 @@ which outputs:
 >  Server running... press ctrl-c to stop.
 ```
 
-If you want to display scheduled sites as well, add a `--future` parameter at the end: `bundle exec jekyll serve --future`. To enable other devices in your local network to connect to the site as well, add a `--host 0.0.0.0` parameter.
+> [!NOTE]  
+> If you want to display scheduled sites as well, add a `--future` parameter at the end: `bundle exec jekyll serve --future`. To enable other devices in your local network to connect to the site as well, add a `--host 0.0.0.0` parameter.
 
+The local site can the be viewed at http://localhost:4000/. It is automatically rebuilt after modifying a file.
 
 ## Option 2: Use Docker
 1. Install Docker Desktop on [Windows](https://docs.docker.com/desktop/install/windows-install/) or [macOS](https://docs.docker.com/desktop/install/mac-install/). Alternatively you can install Docker directly [on Linux](https://docs.docker.com/engine/install/).
 2. Use `docker-compose up` to start your local server.
 
-## Result
-Preview your local site at: [http://localhost:4000](http://localhost:4000). The website is automatically rebuilt after modifying a file.
+The local site can the be viewed at http://localhost:4000/ (even though the console points to http://0.0.0.0:4000/ as the server address). It is automatically rebuilt after modifying a file.

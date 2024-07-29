@@ -5,8 +5,8 @@ After you have [forked](https://docs.github.com/en/free-pro-team@latest/github/g
 > [!TIP]
 > Getting Ruby up and running **on Windows** can be quite a challenge. You're likely better off using Docker (see below for instructions) to deploy the website if you're developing on Windows.
 
-1. Install a full Ruby development environment as described in the official [Jekyll guide](https://jekyllrb.com/docs/installation/).
-2. Install Jekyll and [bundler](https://jekyllrb.com/docs/ruby-101/#bundler) gems:
+1. Install a full Ruby development environment as described in the official [Jekyll guide](https://jekyllrb.com/docs/installation/#guides).
+2. Install the Jekyll and [Bundler](https://jekyllrb.com/docs/ruby-101/#bundler) gems, if you haven't done so in the previous step:
 
 ```
 gem install jekyll bundler
@@ -44,6 +44,9 @@ The local site can the be viewed at http://localhost:4000/. It is automatically 
 
 ## Option 2: Use Docker
 1. Install Docker Desktop on [Windows](https://docs.docker.com/desktop/install/windows-install/) or [macOS](https://docs.docker.com/desktop/install/mac-install/). Alternatively you can install Docker directly [on Linux](https://docs.docker.com/engine/install/).
-2. Use `docker-compose up` to start your local server.
+2. Start the docker daemon by starting Docker Desktop (on Windows or macOS) or [via the CLI](https://docs.docker.com/config/daemon/start/) (on Linux).
+3. Open a terminal in your working directory (this is where you cloned the website to) and use `docker-compose up` to start your local server. 
 
 The local site can the be viewed at http://localhost:4000/ (even though the console points to http://0.0.0.0:4000/ as the server address). It is automatically rebuilt after modifying a file.
+
+For future runs, you can also use the Docker Desktop app (on Windows or macOS) to start the website.

@@ -20,7 +20,8 @@ The latest version of dependencies can, as always, be found here. {: .notice--in
 ```
 
 - Notice tags highlight certain blocks of text. 
-- See [here](https://mmistakes.github.io/minimal-mistakes/post%20formats/post-notice/) for visual examples and further information.
+- See [here](https://mmistakes.github.io/minimal-mistakes/post%20formats/post-notice/) further information. 
+- The style used on libgdx.com is adapted in _sass/minimal-mistakes.scss.
 
 ## Videos
 ```markdown

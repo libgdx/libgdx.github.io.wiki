@@ -45,7 +45,10 @@ The local site can the be viewed at http://localhost:4000/. It is automatically 
 ## Option 2: Use Docker
 1. Install Docker Desktop on [Windows](https://docs.docker.com/desktop/install/windows-install/) or [macOS](https://docs.docker.com/desktop/install/mac-install/). Alternatively you can install Docker directly [on Linux](https://docs.docker.com/engine/install/).
 2. Start the docker daemon by starting Docker Desktop (on Windows or macOS) or [via the CLI](https://docs.docker.com/config/daemon/start/) (on Linux).
-3. Open a terminal in your working directory (this is where you cloned the website to) and use `docker compose up` to start your local server. 
+3. Open a terminal in your working directory (this is where you cloned the website to) and use `docker compose up` to start your local server.
+
+> [!WARNING] 
+> To prevent **[performance issues](https://github.com/microsoft/WSL/issues/4197) on Windows** when using the WSL 2 engine in Docker Desktop, make sure that your website files are located on a Linux subsystem (which can be accessed in the explorer via the path `\\wsl$`) and you start Docker via the corresponding WSL shell (the default one can be started with the `wsl` command in a PowerShell or Windows Command Prompt). 
 
 The local site can the be viewed at http://localhost:4000/ (even though the console points to http://0.0.0.0:4000/ as the server address). It is automatically rebuilt after modifying a file.
 

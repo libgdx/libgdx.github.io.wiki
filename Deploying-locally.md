@@ -53,3 +53,6 @@ The local site can the be viewed at http://localhost:4000/. It is automatically 
 The local site can the be viewed at http://localhost:4000/ (even though the console points to http://0.0.0.0:4000/ as the server address). It is automatically rebuilt after modifying a file.
 
 For future runs, you can also use the Docker Desktop app (on Windows or macOS) to start the website.
+
+> [!NOTE] 
+> If your Docker image becomes outdated after Jekyll or Gemfile updates which cause the build to fail, you can rebuild the image via  `docker compose up --build`.

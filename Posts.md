@@ -62,11 +62,13 @@ This is basically the same as for pages. In additon:
 
 # Specific Types of Posts
 ### Changelogs
-- If you're adding a new changelog post, please don't forget to set the `changelog` tag. This is used to automatically update the link & text on the index page.
-- The `excerpt` in a changelog post must include a short description/introduction that is around 200 characters long. This is displayed on the index page.
-- The roadmap page has to be adapted as well. And don't forget to change the "Last updated" date at the bottom!
+- If you're adding a new changelog post, you can follow the example of one of the previous changelog posts, e.g. [this one](https://raw.githubusercontent.com/libgdx/libgdx.github.io/refs/heads/dev/_posts/2024/2024-10-17-gdx-1-13.md)
+- There are a couple of things you have to pay attention to, when creating this post: 
+   - Please don't forget to set the `changelog` tag. This is used to automatically update the link & text on the index page.
+   - The `excerpt` in a changelog post must include a short description/introduction that is around 200 characters long. This is displayed on the index page.
+- In addition, the roadmap page has to be adapted as well. Don't forget to change the "Last updated" date at the bottom!
 - ~~Furthermore, the [setup tool download](https://github.com/libgdx/libgdx.github.io/tree/dev/assets/downloads/legacy_setup) needs to be brought up to date.~~
-- The version data provided via the API (`https://libgdx.com/service/versions.json`) and shown on the [versions](https://libgdx.com/dev/versions/) page is fetched automatically, whenever the page is deployed.
+- ~~The version data provided via the API (`https://libgdx.com/service/versions.json`) and shown on the [versions](https://libgdx.com/dev/versions/) page is fetched automatically, whenever the page is deployed.~~
 
 ### Community Showcases
 - See [[here|Community Showcases]]

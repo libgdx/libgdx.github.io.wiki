@@ -101,6 +101,14 @@ tag_preview:
 - Automatically generated **meta descriptions for wiki pages** (_includes/seo.html): if no `description` or `excerpt` is specified for a wiki pages, the first 30 words of a page are used as meta description by default. However, there is one caveat with this automatic description generation: it processes the post content at a time when liquid tags are not yet parsed. So any wiki page that has liquid tags in their first few paragraphs should set a custom description.
 - A **simple search feature for wiki pages** (wiki/search.md, _includes/wiki_masthead.html); it uses [Lunr](https://lunrjs.com/) to index the full page content of the wiki pages
 - Custom styles for the notice blocks (_sass/minimal-mistakes.scss)
+- **Feature row** entries support **tags** shown underneath the title (_includes/feature_row.html). The tags are automatically given a css class called `tag--NAME` (where `NAME` is the name given to the tag) which can be used to style them:
+   ```css
+   .tag--free {
+     border-color: #4caf50;
+     color: #4caf50;
+   }
+   ```
+   <!-- TODO: Add picture of https://libgdx.com/dev/tools/ -->
 <br/>
 
 # Jekyll Plugins

@@ -115,4 +115,4 @@ tag_preview:
 Our custom Jekyll plugins are located in the [_plugins](https://github.com/libgdx/libgdx.github.io/blob/dev/_plugins) directory.
 
 ## `libgdx_fetch_versions`
-Upon deployment of the page, this plugin automatically fetches the libGDX version data from the main repo and exposes it via `{{ site.data.versions }}`. It is used [here](https://libgdx.com/dev/versions/), [here](https://libgdx.com/service/versions.json) and [here](https://libgdx.com/wiki/start/project-generation#settings).
+Upon deployment of the page, this plugin automatically fetches the libGDX version data from the main repo and exposes it via `{{ site.data.versions.libgdxRelease }}`. It is used [here](https://libgdx.com/dev/versions/), [here](https://libgdx.com/service/versions.json) and [here](https://libgdx.com/wiki/start/project-generation#settings).

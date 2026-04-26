@@ -68,7 +68,7 @@ This is basically the same as for pages. In additon:
    - The `excerpt` in a changelog post must include a short description/introduction that is around 200 characters long. This is displayed on the index page.
 - In addition, the roadmap page (_pages/roadmap.md) has to be adapted as well. Don't forget to change the "Last updated" date at the bottom!
 - ~~Furthermore, the [setup tool download](https://github.com/libgdx/libgdx.github.io/tree/dev/assets/downloads/legacy_setup) needs to be brought up to date.~~
-- ~~The version data provided via the API (`https://libgdx.com/service/versions.json`) and shown on the [versions](https://libgdx.com/dev/versions/) page is fetched automatically, whenever the page is deployed.~~
+- ~~The version data provided via the API (`https://libgdx.com/service/versions.json`) and shown on the [versions](https://libgdx.com/dev/versions/) page [is fetched automatically](https://github.com/libgdx/libgdx.github.io/wiki/Custom-Additions#libgdx_fetch_versions), whenever the page is deployed.~~
 
 ### Community Showcases
 - See [[here|Community Showcases]]
